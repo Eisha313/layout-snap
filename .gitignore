@@ -6,7 +6,6 @@ dist/
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 
@@ -22,5 +21,4 @@ npm-debug.log*
 coverage/
 
 # Environment
-.env
-.env.local
+config.bat

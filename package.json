@@ -10,8 +10,8 @@
     "src"
   ],
   "scripts": {
-    "build": "rollup -c",
-    "dev": "rollup -c -w",
+    "build": "node init && rollup -c",
+    "dev": "node init && rollup -c -w",
     "lint": "eslint src/",
     "lint:fix": "eslint src/ --fix",
     "test": "jest",
